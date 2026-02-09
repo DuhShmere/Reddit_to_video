@@ -1,4 +1,14 @@
-.env
+# Videos
+*.mp4
+*.mov
+*.avi
+
+# Binaries
+ffmpeg
+
 # Python cache
 __pycache__/
 *.pyc
+
+# Env
+.env
